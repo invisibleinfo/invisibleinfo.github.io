@@ -1,3 +1,12 @@
+- title: Invisible Conflicts
+  image: images/invisible-conflicts.jpg
+  link: research/conflicts
+  description: Analyzes under-reported armed conflicts and humanitarian crises worldwide, revealing patterns of media neglect and geopolitical bias in global awareness.
+  tags:
+    - geospatial analysis
+    - NLP
+    - conflict studies
+
 - title: Invisible Languages
   image: images/invisible-languages.jpg
   link: research/languages
@@ -22,15 +31,6 @@
   tags:
     - computer vision
     - media psychology
-
-- title: Invisible Conflicts
-  image: images/invisible-conflicts.jpg
-  link: research/conflicts
-  description: Analyzes under-reported armed conflicts and humanitarian crises worldwide, revealing patterns of media neglect and geopolitical bias in global awareness.
-  tags:
-    - geospatial analysis
-    - NLP
-    - conflict studies
 
 - title: Invisible Books
   image: images/background.jpg
